@@ -1,50 +1,50 @@
 {
-  "version": "2026.12.07-ota",
-  "updatedAt": "2026-12-07T04:03:47.408Z",
+  "version": "2026.12.14-ota",
+  "updatedAt": "2026-12-14T00:54:56.980Z",
   "totalCards": 417,
-  "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/cards.json",
-  "offersUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/offers.json",
-  "totalOffers": 18,
+  "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/cards.json",
+  "offersUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/offers.json",
+  "totalOffers": 34,
   "shards": {
     "gb": {
-      "version": "2026.12.07-ota",
+      "version": "2026.12.14-ota",
       "totalCards": 36,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/gb.json"
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/gb.json"
     },
     "eu": {
-      "version": "2026.12.07-ota",
-      "totalCards": 62,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/eu.json"
+      "version": "2026.12.14-ota",
+      "totalCards": 72,
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/eu.json"
     },
     "in": {
-      "version": "2026.12.07-ota",
+      "version": "2026.12.14-ota",
       "totalCards": 30,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/in.json"
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/in.json"
     },
     "apac": {
-      "version": "2026.12.07-ota",
-      "totalCards": 54,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/apac.json"
+      "version": "2026.12.14-ota",
+      "totalCards": 58,
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/apac.json"
     },
     "jp": {
-      "version": "2026.12.07-ota",
+      "version": "2026.12.14-ota",
       "totalCards": 23,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/jp.json"
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/jp.json"
     },
     "latam": {
-      "version": "2026.12.07-ota",
-      "totalCards": 23,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/latam.json"
+      "version": "2026.12.14-ota",
+      "totalCards": 35,
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/latam.json"
     },
     "ae": {
-      "version": "2026.12.07-ota",
-      "totalCards": 20,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/ae.json"
+      "version": "2026.12.14-ota",
+      "totalCards": 28,
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/ae.json"
     },
     "cn": {
-      "version": "2026.12.07-ota",
+      "version": "2026.12.14-ota",
       "totalCards": 21,
-      "feedUrl": "https://raw.githubusercontent.com/KarthikRam21/cardback-catalog/main/shards/cn.json"
+      "feedUrl": "https://raw.githubusercontent.com/Lifoliolabs/cardback-catalog/main/shards/cn.json"
     }
   }
 }
